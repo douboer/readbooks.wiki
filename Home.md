@@ -14,7 +14,7 @@
 
 ID | status | [书名](https://book.douban.com/mine?status=wish) / time/author / progress / / thinking |
 --- |:---  |:--- 
-1 | :green_book: |  战国日本  /  201904xx  /   /   <br><br>  :star::star::star::star: 
+1 | :green_book: |  战国日本  /  201904xx  /   / ---  <br><br>  :star::star::star::star: 
 2 | :green_book: |  5G网络架构  /  杨峰义等/201904xx  /   /   <br><br>  :star::star::star:  
 3 | :green_book: |  通信指导-从微积分到5G /  杨学志/201904xx  /   /   <br><br>  :star::star::star:  
 4 | :green_book: |  极简欧洲史  /   /   /   <br><br> :star::star::star::star:  
