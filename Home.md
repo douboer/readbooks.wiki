@@ -1,6 +1,6 @@
 
 # 阅读管理
-[imgs](imgs/haveaniceday1.jpg)
+![imgs](imgs/haveaniceday1.jpg)
 
 #### from 2019/4/8
 
