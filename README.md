@@ -1,6 +1,6 @@
 
 
-# ![img](../imgs/haveaniceday1.jpg) 阅读管理
+# ![img](https://github.com/douboer/readbooks/blob/master/imgs/haveaniceday1.jpg) 阅读管理
 
 #### from 2019/4/8
 
