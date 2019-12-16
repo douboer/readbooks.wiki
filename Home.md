@@ -90,10 +90,11 @@ ID | status | [书名](https://book.douban.com/mine?status=wish) | time/author /
 73 | :heart: |  [DevOps实施手册](https://book.douban.com/subject/30216612/)  |  time/[美]Sanjeev Sharma  /  progress  /   <br><br>  review  
 74 | :green_book: | 刀光剑影话禅宗 | 20191120/熊晋仁/100%/ / 言简意丰，暗合禅机，脑路清奇，不落俗套，不太老实，别想出版，禅宗么，棍棒拳脚呵斥那都是开悟的手段
 75 | :green_book: | [一生的读书计划](https://book.douban.com/subject/27598718/) | 20191125/[美]克里夫顿·费迪曼/ / <br><br>133为书的书评，跨越2千年的书，中国孔子、孟子、司马迁、鲁迅、罗贯中、吴承恩、曹雪芹等在其目录，以作者名字编写目录，简要了解作者和他的作品，浮光掠影，感兴趣的挑着看。看到三岛由纪夫这篇，差点获得诺贝尔文学奖的严重军国主义倾向分子作家，关于此人自杀的行为艺术，并非歪曲，基本客观，每篇独立，随便翻挑感兴趣看看就是了，弗洛伊德和劳伦斯印象深刻 :star::star::star:
-76 | :green_book: | [第五项修炼·心灵篇](https://book.douban.com/subject/5326292/) | 20191126/ [美] 彼得·圣吉 / <br><br>因为<DevOps实践指南>引了这本书的一句话。拿到书第一眼不小心先看到了尾声，大讲水听到不同音乐的的结晶图片，似乎水能理解音乐的本质，我默默的把书扔了。。。这个叫水知道答案的实验据说是有个日本人做的，在n年前看到过，用这种看一眼就知的显而易见的伪科学当高级例证，这立论基础有问题，推论必定有谬误，豆瓣8.0哈，呵呵了 :star::star:
+76 | :green_book: | [第五项修炼·心灵篇](https://book.douban.com/subject/5326292/) | 20191126/ [美] 彼得·圣吉 / <br><br>因为<DevOps实践指南>引了这本书的一句话。拿到书第一眼不小心先看到了尾声，大讲水听到不同音乐的的结晶图片，似乎水能理解音乐的本质，默默的把书扔了。。。这个叫水知道答案的实验据说是有个日本人做的，在n年前看到过，用这种看一眼就知的显而易见的伪科学当高级例证，这立论基础有问题，推论必定有谬误，豆瓣8.0哈，呵呵了 :star::star:
 77 | :green_book: | [持续交付](https://book.douban.com/subject/6862062/) | 20191203/Jez Humble.. / <br><br>很有指导意义，价值观+最佳实践，差的太远，矫枉还需过正，对我们这样的组织，尤其有现实和警示作用，不管是做开发、运维、测试，都应该好好读一读，有时间再写总结吧 :star::star::star::star::star:
 78 | :book: | [Effective DevOps](https://book.douban.com/subject/26631259/) | 20191203/Jennifer Davis .. / <br><br>
 79 | :green_book: | [论证是一门学问](https://book.douban.com/subject/5399343/) | 20191212/[英]安东尼.韦斯顿 / 100% / / 关于论证思路和组织的一般表述，论证的基本原则，这些原则对于论证都是相当基础和重要的。书中也指出许多论证过程中的错误都，有些还是比较隐形、常见、或让人无可辨别的错位，如循环论证、关联当因果、因果颠倒等。在逻辑学中都有涉及，实际上是一些基本逻辑。非常浅显易懂。:star::star::star::star:
+80 | :book: | [文字的故事](https://book.douban.com/subject/4067778/) | 20101216/author / progress / / review
 x | :heart: | [name]() | time/author / progress / / review
 x | [T] | test | | 190808 | |<b>test</b> <br> <ol><li>xx<li>yy<li>zz</ol> <br> <ul><li>xxx<li>yyy<li>zzz</ul>  <br> <li>xxxx<li>yyyy<li><i>zzzz</i>  |
 x | | 书名 | 时间/作者 / 进度 / / 后感
