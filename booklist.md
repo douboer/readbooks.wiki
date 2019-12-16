@@ -45,7 +45,7 @@ ID | status | [书名](https://book.douban.com/mine?status=wish)
 38 | :green_book: |  瞩望新轴心时代：在新世纪的哲学思考  
 39 | :green_book: |  魁拔之书  
 40 | :green_book: |  重新定义团队：谷歌如何工作  
-41 | :book: |  群氓之族  
+41 | :green_book: |  群氓之族  
 42 | :heart: |  [奥斯曼帝国](https://book.douban.com/subject/33387414/)  
 43 | :heart: |  [遙遠的目擊者](https://book.douban.com/subject/25736938/)  
 44 | :heart: |  [持续交付](https://book.douban.com/subject/30419555/)  
