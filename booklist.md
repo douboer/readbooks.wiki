@@ -1,7 +1,7 @@
 
 # 阅读管理
 ![imgs](imgs/haveaniceday1.jpg)
-#### :green_book:  已读  :book:  在读  :heart:  想读 
+#### :green_heart::green_book:  已读  :book:  在读  :heart:  想读 
 
 ID | status | [书名](https://book.douban.com/mine?status=wish) 
 --- |:--- |:---
