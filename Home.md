@@ -110,6 +110,67 @@ ID | status | [书名](https://book.douban.com/mine?status=wish) | time/author /
 94 | :heart: | [疯癫与文明 : 理性时代的疯癫史](https://book.douban.com/subject/20258504/) | time/米歇尔·福柯 / progress / / review
 95 | :heart: | [规训和惩罚](https://book.douban.com/subject/20258505/) | time/米歇尔·福柯 / progress / / review
 ds | :green_book: | 决胜法庭 | 20200224 / [连续剧] 疫情在家陪家人追剧，观感如下：<br><br> 1. 公检法一家亲，公安人员感觉就是检察官的小弟，让干啥干啥，检察员甚至可以经常的客串过下公安刑侦的瘾 <br><br> 2. 破案基本上靠举报，大案要案关键时候都有人邮寄证物过来，正如马队说的“又是匿名举报，群众力量真大，公安快失业了” <br><br> 3. 大BOSS定罪的关键证物还是靠辩方律师提供，所谓“正义即胜利”，虽然很解气，可这辩方律师（被告女儿）太没有职业操守了吧。
+96 | :heart: | [西雅图之声](https://book.douban.com/subject/25876391/) | [美]马克亚姆 / 牛唯薇 / 上海三联书店 / 2014-5-15 / 94.00元
+97 | :heart: | [伤花怒放：摇滚的被缚与抗争](https://book.douban.com/subject/3202574/) | 郝舫 / 东方出版社 / 1993-12 / 11.8元
+98 | :heart: | [与恶魔对话](https://book.douban.com/subject/34841405/) | [日]佐藤光郎 / 费晓东 / 东方出版社 / 2019-10 / 59.80元
+99 | :heart: | [灿若黎明](https://book.douban.com/subject/34663191/) | 【美】艾米·哈蒙 / 吴超 / 百花洲文艺出版社 / 2019-10 / 45.00元
+100 | :heart: | [中央帝国的哲学密码](https://book.douban.com/subject/30276702/) | 郭建龙 / 鹭江出版社 / 2018-8 / 78.00元
+101 | :heart: | [规训与惩罚(修订译本)(第4版)](https://book.douban.com/subject/20258505/) | [法] 米歇尔·福柯 / 刘北成 / 生活·读书·新知三联书店 / 2012-9 / 38.00元
+102 | :heart: | [福柯的生死爱欲](https://book.douban.com/subject/27194525/) | [美]詹姆斯·E.米勒(James E. Miller) / 高毅 / 世纪文景 | 上海人民出版社 / 2018-6 / 118.00元
+103 | :heart: | [西方的困局](https://book.douban.com/subject/34833909/) | [德]海因里希·奥古斯特·温克勒 / 童欣 / 中信出版集团 / 2019-12-15 / 68.00元
+104 | :heart: | [撼动世界史的思想家格斗](https://book.douban.com/subject/27620804/) | [日]茂木诚 / 王宗瑜 / 中信出版集团·新思文化 / 2018-7-25 / 42.00
+105 | :heart: | [叛逆的思想家](https://book.douban.com/subject/34431960/) | [意]皮耶尔乔治·奥迪弗雷迪 / 姚轶苒 / 北京联合出版公司 / 2019-8 / 68.00元
+106 | :heart: | [农村公社、改革与革命](https://book.douban.com/subject/1283906/) | 金雁 / 中央编译出版社 / 1996 / 16.50
+107 | :heart: | [当代中国的社会治理与政治秩序](https://book.douban.com/subject/24743959/) | 冯仕政 / 中国人民大学出版社 / 2013-5 / 30.00元
+108 | :heart: | [筚路维艰](https://book.douban.com/subject/26171466/) | 萧冬连 / 社会科学文献出版社 / 2014-10-1 / 元 45.00
+109 | :heart: | [转型中的地方政府](https://book.douban.com/subject/27120243/) | 周黎安 / 格致出版社 / 2017-8 / 78.00元
+110 | :heart: | [以利为利](https://book.douban.com/subject/10587755/) | 周飞舟 / 上海三联书店 / 2012-2-1 / 35.00元
+111 | :heart: | [紫川（全五册）](https://book.douban.com/subject/4212812/) | 老猪 / 江苏文艺出版社 / 2010-1 / 150.00元
+112 | :heart: | [华胥引（全二册）](https://book.douban.com/subject/5916880/) | 唐七公子 / 现代出版社 / 2011-1 / 39.80元
+113 | :heart: | [适应性市场](https://book.douban.com/subject/30261113/) | [美] 罗闻全 / 何平 / 中信出版集团股份有限公司 / 2018-6-1 / 88.00
+114 | :heart: | [日耳曼尼亚](https://book.douban.com/subject/30317406/) | [英]西蒙·温德尔 / 吴斯雅 / 上海社会科学院出版社 / 2019-1-1 / 112
+115 | :heart: | [我们赖以生存的隐喻](https://book.douban.com/subject/26298597/) | [美] 乔治·莱考夫 / 何文忠 / 浙江大学出版社 / 2015-4 / 45.00元
+116 | :heart: | [呼吸](https://book.douban.com/subject/34672176/) | [美] 特德·姜 / 耿辉 / 译林出版社 / 2019-12 / 42
+117 | :heart: | [心流](https://book.douban.com/subject/27186106/) | [美] 米哈里·契克森米哈赖 / 张定绮 / 中信出版集团 / 2017-11 / 49.00
+118 | :heart: | [最后的对话 Ⅰ](https://book.douban.com/subject/30126849/) | [阿根廷] 豪尔赫·路易斯·博尔赫斯 / 陈东飚 / 新星出版社 / 2018-8-1 / 58.00
+119 | :heart: | [科学发现的逻辑](https://book.douban.com/subject/3201509/) | (英)波珀 / 查汝强 / 科学出版社 / 1986-10 / 2.4
+120 | :heart: | [通过知识获得解放](https://book.douban.com/subject/1270267/) | [英]卡尔·波普尔 / 范景中 / 中国美术学院出版社 / 1998-1 / 29.50元
+121 | :heart: | [马其顿的亚历山大](https://book.douban.com/subject/27593864/) | [英] 彼得·格林 / 詹瑜松 / 民主与建设出版社 / 2018-3 / 118.00元
+122 | :heart: | [亚洲史概说](https://book.douban.com/subject/27116725/) | [日] 宫崎市定 / 谢辰 / 民主与建设出版社 / 2017-11 / 80.00元
+123 | :heart: | [国王的人马](https://book.douban.com/subject/25891880/) | [美] 罗伯特·佩恩·沃伦 / 陶洁 / 上海译文出版社 / 2014-6 / 59.00
+124 | :heart: | [人生海海](https://book.douban.com/subject/30475767/) | 麦家 / 北京十月文艺出版社 / 2019-4 / 55.00元
+125 | :heart: | [欧洲与没有历史的人](https://book.douban.com/subject/30194494/) | [美] 埃里克·R.沃尔夫 / 贾士蘅 / 民主与建设出版社 / 2018-8 / 110.00元
+126 | :heart: | [自下而上](https://book.douban.com/subject/27000191/) | [英] 马特·里德利 / 闾佳 / 机械工业出版社 / 2017-7 / 79.00
+127 | :heart: | [两个世界的战争](https://book.douban.com/subject/30254388/) | [美]安东尼·帕戈登(Anthony Pagden) / 方宇 / 后浪丨民主与建设出版社 / 2018-9 / 110.00元
+128 | :heart: | [胡适四十自述](https://book.douban.com/subject/21362933/) | 胡适 / 华文出版社 / 2013-1 / 27.00元
+129 | :heart: | [银元时代生活史](https://book.douban.com/subject/2118743/) | 陈存仁 / 广西师范大学出版社 / 2007-5 / 38.00元
+130 | :heart: | [煤老板自述三十年](https://book.douban.com/subject/6105339/) | 老五 / 文化艺术出版社 / 2011-4 / 29.80元
+131 | :heart: | [存在主义心理治疗](https://book.douban.com/subject/26304954/) | (美) 亚隆 / 黄峥 / 商务印书馆 / 2015-5 / 79.00
+132 | :heart: | [文明的历史](https://book.douban.com/subject/26828744/) | [美] 丹尼尔·布尔斯廷 / 吕佩英、汤永宽、 吴晓妮等 / 上海译文出版社 / 2016-10 / 388
+133 | :heart: | [被讨厌的勇气](https://book.douban.com/subject/26369699/) | 岸见一郎 / 渠海霞 / 机械工业出版社 / 2015-3-1 / 39.8
+134 | :heart: | [亲密关系](https://book.douban.com/subject/1437973/) | [美] 莎伦·布雷姆 / 郭辉 / 人民邮电出版社 / 2005-10 / 49.00元
+135 | :heart: | [编程之魂](https://book.douban.com/subject/4719230/) | Federico Biancuzzi / 闫怀志 / 电子工业出版社 / 2010-04 / 59.80元
+136 | :heart: | [第二十二条军规](https://book.douban.com/subject/1088812/) | [美] 约瑟夫·海勒 / 扬恝 / 译林出版社 / 2006-6 / 23.50元
+137 | :heart: | [嘻哈美国](https://book.douban.com/subject/21980314/) | [美]尼尔森·乔治 / 李宏杰 / 江苏人民出版社 / 2013-3-2 / 29.00元
+138 | :heart: | [给所有人的黑塞童话](https://book.douban.com/subject/30488936/) | [德] 赫尔曼·黑塞 / 杨梦茹 / 未读·文艺家 北京联合出版公司 / 2019-4 / 88.00元
+139 | :heart: | [切尔诺贝利的悲鸣](https://book.douban.com/subject/26641665/) | [白俄] S·A·阿列克谢耶维奇 / 方祖芳 / 花城出版社 / 2015-11 / 42.00元
+140 | :heart: | [送你一颗子弹](https://book.douban.com/subject/4238362/) | 刘瑜 / 上海三联书店 / 2010-1 / 25.00元
+141 | :heart: | [美国宪政历程](https://book.douban.com/subject/26430184/) | 任东来 / 中国法制出版社 / 2015-6-10 / 48.00
+142 | :heart: | [影响力](https://book.douban.com/subject/1786387/) | [美] 罗伯特·西奥迪尼 / 陈叙 / 中国人民大学出版社 / 2006-5 / 45.00元
+143 | :heart: | [像艺术家一样思考](https://book.douban.com/subject/30324950/) | [英] 威尔·贡培兹 / 艾欣 / 后浪丨湖南美术出版社 / 2019-4 / 36.00元
+144 | :heart: | [不必读书目](https://book.douban.com/subject/10466455/) | 刀尔登 / 山西人民出版社 / 2012-2-1 / 25.00元
+145 | :heart: | [棉花帝国](https://book.douban.com/subject/30411849/) | [美]斯文·贝克特 / 徐轶杰 / 民主与建设出版社 / 2019-4 / 118.00元
+146 | :heart: | [泛若不系之舟](https://book.douban.com/subject/25920202/) | 傅真 / 中信出版社 / 2014-8 / 元 39.80
+147 | :heart: | [生育制度](https://book.douban.com/subject/3182177/) | 费孝通 / 商务印书馆 / 2008-1 / 20.00元
+148 | :heart: | [人格心理学(第八版)](https://book.douban.com/subject/26004131/) | Jerry M·Burger / 陈会昌 / 中国轻工业出版社 / 2014-9-1 / 68.00元
+149 | :heart: | [逻辑新引?怎样判别是非](https://book.douban.com/subject/1077688/) | 殷海光 / 上海三联书店 / 2004-07-01 / 20.00
+150 | :heart: | [你的灯亮着吗? ](https://book.douban.com/subject/1135754/) | (美国)唐纳德?高斯等著 / 章柏幸 / 清华大学出版社 / 2003-1 / 25.00元
+151 | :heart: | [魔鬼出没的世界](https://book.douban.com/subject/4829928/) | 卡尔·萨根 / 李大光 / 海南出版社 / 2010-5 / 39.80元
+152 | :heart: | [我们为什么离正义越来越远](https://book.douban.com/subject/10434858/) | 熊逸 / 湖南文艺出版社 / 2012-1 / 32.80元
+153 | :heart: | [苦水音乐](https://book.douban.com/subject/21778349/) | (美)查尔斯·布考斯基 / 巫土 / 广西师范大学出版社 / 2013-8 / 32.00
+154 | :heart: | [此地无人生还](https://book.douban.com/subject/2364215/) | [美] 杰里·霍普金斯 / 董楠 / 江苏人民出版社 / 2008-1 / 36.00
+155 | :heart: | [信息简史](https://book.douban.com/subject/25752043/) | [美] 詹姆斯·格雷克 / 高博 / 人民邮电出版社 / 2013-10 / 69.00元
+
 x | :heart: | [name]() | time/author / progress / / review
 x | [T] | test | | 190808 | |<b>test</b> <br> <ol><li>xx<li>yy<li>zz</ol> <br> <ul><li>xxx<li>yyy<li>zzz</ul>  <br> <li>xxxx<li>yyyy<li><i>zzzz</i>  |
 x | | 书名 | 时间/作者 / 进度 / / 后感
@@ -128,6 +189,9 @@ ID||||||||
 
 %s/\(^\d\+ |.\{-}|\)\(.\{-}\)|\(.\{-}\)|\(.\{-}\)|\(.\{-}\)|\(.\{-}\)|
 \(^\d\+ |.\{-}|.\{-}|.\{-}|.\{-}|.\{-}|.\{-}|\).*
+
+let i=1 | g/^x/s//\=i/ | let i=i+1
+
 
 ID | status | [书名](https://book.douban.com/mine?status=wish) / time/author / progress / / thinking |
 --- |:---  |:--- 
