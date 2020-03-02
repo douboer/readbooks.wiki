@@ -94,6 +94,10 @@ ID | status | [书名](https://book.douban.com/mine?status=wish) | time/author /
 78 | :book: | [Effective DevOps](https://book.douban.com/subject/26631259/) | 20191203/Jennifer Davis .. / <br><br>
 79 | :green_book: | [论证是一门学问](https://book.douban.com/subject/5399343/) | 20191212/[英]安东尼.韦斯顿 / 100% / / 关于论证思路和组织的一般表述，论证的基本原则，这些原则对于论证都是相当基础和重要的。书中也指出许多论证过程中的错误都，有些还是比较隐形、常见、或让人无可辨别的错位，如循环论证、关联当因果、因果颠倒等。在逻辑学中都有涉及，实际上是一些基本逻辑。非常浅显易懂。:star::star::star::star:
 
+---
+2020年阅读管理
+---
+
 ID | status | [书名](https://book.douban.com/mine?status=wish) | time/author / progress / / thinking |
 --- |:--- |:--- |:--
 1 | :green_book: | [文字的故事](https://book.douban.com/subject/4067778/) | 20200116/author / 100% / / 对古人造字之机巧精妙有了更直观的认识，有意思。期盼作者能够出一本甲骨文考略的工具书，作者是文学家，不知道是不是文字学家和书法家，奢望了。:star::star::star::star:
