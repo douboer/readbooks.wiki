@@ -177,8 +177,6 @@ ds | :green_book: | 决胜法庭 | x / [连续剧] 疫情在家陪家人追剧�
 74 | :heart: | [苦水音乐](https://book.douban.com/subject/21778349/) | (美)查尔斯·布考斯基 / 巫土 / 广西师范大学出版社 / 2013-x / 32.00
 75 | :heart: | [此地无人生还](https://book.douban.com/subject/2364215/) | [美] 杰里·霍普金斯 / 董楠 / 江苏人民出版社 / 2008-x / 36.00
 76 | :heart: | [信息简史](https://book.douban.com/subject/25752043/) | [美] 詹姆斯·格雷克 / 高博 / 人民邮电出版社 / 2013-x / 69
-
-
 x | :heart: | [name]() | time/author / progress / / review
 x | [T] | test | | 190808 | |<b>test</b> <br> <ol><li>xx<li>yy<li>zz</ol> <br> <ul><li>xxx<li>yyy<li>zzz</ul>  <br> <li>xxxx<li>yyyy<li><i>zzzz</i>  |
 x | | 书名 | 时间/作者 / 进度 / / 后感
