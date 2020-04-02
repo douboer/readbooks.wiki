@@ -1,6 +1,7 @@
 
-# 阅读管理
+# 阅读管理,迁移至[Gitee](https://gitee.com/douboer/readbooks/wikis/pages)
 ![imgs](imgs/haveaniceday1.jpg)
+
 
 ```
 春来野花香 秋放白云忙 了了无所事 无语问太阳
@@ -15,7 +16,8 @@
 
 ID | status | [书名](https://book.douban.com/mine?status=wish) | time/author / progress / / thinking |
 --- |:--- |:--- |:--
-1 | :green_book: | [文字的故事](https://book.douban.com/subject/4067778/) | 202001xx/author / 100% / / 对古人造字之机巧精妙有了更直观的认识，有意思。期盼作者能够出一本甲骨文考略的工具书，作者是文学家，不知道是不是文字学家和书法家，奢望了。:star::star::star::star:
+1 | :heart: | [论语译注](https://book.douban.com/subject/10743516/) | time/ 杨伯峻 / progress / / review
+1 | :green_book: | [文字的故事](https://book.douban.com/subject/4067778/) | 202001xx/author / 100% / / 观止于古人造字之机巧精妙。不是研究文字的读者，估计主要是借造字这个入口了解思想文化吧，书中涉及的甲骨/金文字数不多，我倒真被这不多的文字造字法的解读吸引了，期盼作者能够出一本甲骨文考略的书，这估计会花大把的时间，而且又必定是一本滞销书，作者是文学家，这么吃力不讨好，奢望了。<br><br>或许等累积足够，又有大把时间，如果还有兴趣，我自己出一本吧，先立个FLAG吧。:star::star::star::star:
 2 | :book: | [市场的逻辑](https://book.douban.com/subject/10530219/) | 20200116/author / 100% / / 
 3 | :green_book: | [钱从哪里来](https://book.douban.com/subject/27157288/) | 20200116/author / 100% / / 感觉像知乎帖子，关于未来、择业、经济、房产、城市、股市等话题，作者是用功的，有很多数据支撑，结论也非常明确，类似逻辑思维这类年会演讲主题。这类所谓干货满满的内容，恰恰可能是经过包装的大道理、精致的废话，最多也就是伪装的通识，只是换了一种方式或换一个角度来说罢了，这当然不错的，甚至还会让人觉得相见恨晚或者强烈共鸣。<br><br>书中关于未来“怕老”“爱美”“孤独”是消费蓝海是有些道理的。关于对比欧美日等城市，得出中国城市化进程远远没有结束的结论也是值得参考。 :star::star::star::star::heavy_minus_sign:
 4 | :book: | [中国古代简史](https://book.douban.com/subject/26614948/) | 202001xx/author / 100% / / 
